@@ -1,4 +1,4 @@
-namespace AIDomainModel;
+namespace AIDomainModel.Domain;
 
 public class Person
 {

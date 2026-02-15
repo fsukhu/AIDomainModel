@@ -1,3 +1,4 @@
+using AIDomainModel.Domain;
 using Xunit;
 
 namespace AIDomainModel.Tests;
